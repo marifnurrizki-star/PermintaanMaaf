@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffe4f1;
+  margin: 0;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+/* Amplop */
+.envelope {
+  width: 200px;
+  height: 120px;
+  background: #ffcad4;
+  margin: 50px auto;
+  position: relative;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.5s;
+}
+.envelope:hover { transform: scale(1.1); }
+.flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 60px solid #ff9aae;
+}
+.letter {
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  right: 20px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+/* Isi Surat */
+.hidden { display: none; }
+#letterContent {
+  background: #fff0f6;
+  padding: 20px;
+  border-radius: 15px;
+  animation: fadeIn 1s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8);}
+  to { opacity: 1; transform: scale(1);}
+}
+.cute-animations {
+  margin: 20px;
+  font-size: 40px;
+}
+.bear {
+  animation: bounce 1s infinite alternate;
+}
+.doll {
+  animation: swing 2s infinite alternate;
+}
+@keyframes bounce {
+  from { transform: translateY(0);}
+  to { transform: translateY(-20px);}
+}
+@keyframes swing {
+  from { transform: rotate(-10deg);}
+  to { transform: rotate(10deg);}
+}
+
+/* Tombol */
+button {
+  padding: 10px 20px;
+  border: none;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+#noBtn { background: #ff7675; color: white; }
+#yesBtn { background: #55efc4; color: black; }
+
+/* Hati */
+#loveContent {
+  margin-top: 50px;
+}
+.heart {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  margin:50px auto;
+  transform: rotate(-45deg);
+  animation: beat 1s infinite;
+}
+.heart:before,
+.heart:after {
+  content: "";
+  width: 100px;
+  height: 100px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+}
+.heart:before { top: -50px; left: 0; }
+.heart:after { left: 50px; top: 0; }
+@keyframes beat {
+  0%, 100% { transform: scale(1) rotate(-45deg);}
+  50% { transform: scale(1.2) rotate(-45deg);}
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  margin-top: 20px;
+}
+
+.flower-img {
+  width: 150px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: fadeIn 2s ease;
+}
+

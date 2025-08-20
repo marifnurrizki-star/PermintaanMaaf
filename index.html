@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Permintaan Maaf Lucu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- BACKSOUND -->
+  <audio id="backsound" autoplay loop>
+    <source src="musik.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Amplop -->
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="letter">💌</div>
+  </div>
+
+  <!-- Isi Surat -->
+  <div id="letterContent" class="hidden">
+    <h2>maafffffffffffffffffff yaaaaaa sayaaaaaaaangggggggggg</h2>
+    <p>sayang aku mau minta maaf bangett bangett bangett aku bukan pasangan yg sempurna, aku sering bikin salah terus, ego tinggi, omongan aku lebih cepet keluar daripada pikiran aku. aku selalu bikin kamu nangis.
+sayang maafin aku sikap aku bikin kamu ngerasa ga dihargai, maaf bangett buat hal yang bikin hati kamu terluka. aku bakal lebih hati hati lagi.
+aku ingin terus belajar mencintai kamu dengan cara yg bener, lebih sabar, lebih lembut, lebih perhatian, lebih peka. aku pengen jadi alasan kamu senyum setiap hari bukan jadi penyebab luka kamu. aku pengen kita bisa liat masa depan sama sama.
+kamu rumah buat aku, kalo aku lakuin salah lagi bilang yaa jangan diem supaya aku bisa terus belajar jadi pribadi yg lebih baik buat kedepanya im so sorry 
+apa kamu mau maafin aku?  </p>
+    <div class="cute-animations">
+      <div class="bear">ʕ•ᴥ•ʔ</div>
+      <div class="doll">🎎</div>
+    </div>
+    <div class="buttons">
+      <button id="noBtn" onclick="noForgive()">ga diaafin🥺☹️</button>
+      <button id="yesBtn" onclick="yesForgive()">di maafin😁😘</button>
+    </div>
+  </div>
+
+  <!-- Hati + I Love You -->
+  <div id="loveContent" class="hidden">
+    <div class="heart"></div>
+    <h1>yeayyyyy dimaafin makasihh sayaangggg😘😘❤️ 
+      I LOVE YOUU
+    </h1>
+    <button onclick="nextStep()">Next</button>
+  </div>
+
+      <!-- Bunga Foto -->
+<div id="roseContent" class="hidden">
+  <div class="gallery">
+    <img src="kucing.jpg" alt="Bunga Mawar" class="flower-img">
+    <img src="meong.jpg" alt="Bunga Mawar" class="flower-img">
+    <img src="mawar.jpg" alt="Bunga Mawar" class="flower-img">
+    <img src="hitam.jpg" alt="Bunga Mawar" class="flower-img">
+    <img src="wink.jpg" alt="Bunga Mawar" class="flower-img">
+    <img src="buatkamu.jpg" alt="Bunga Mawar" class="flower-img">
+  </div>
+  <h2>Bunga Indah Untukmu manis 🌹💖
+    yang asli nyusul yaa
+  </h2>
+</div>
+
+<button onclick="document.getElementById('backsound').play()">▶</button>
+  <button onclick="document.getElementById('backsound').pause()">⏸</button>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
